@@ -1,0 +1,17 @@
+# 題庫原始資料（含版權內容，絕對不可進公開 repo）
+raw-pdf/
+extraction/
+question-bank-final/
+
+# 前端依賴
+frontend/node_modules/
+frontend/dist/
+
+# 環境變數
+.env
+.env.local
+.env*.local
+
+# 系統檔案
+.DS_Store
+Thumbs.db
